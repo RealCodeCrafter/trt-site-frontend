@@ -1,0 +1,609 @@
+import flag1 from "../assets/partner/flag1.png";
+import flag2 from "../assets/partner/flag2.png";
+import flag3 from "../assets/partner/flag6.png";
+
+import icon1 from "../assets/partner/icon1.png";
+import icon2 from "../assets/partner/icon2.png";
+import icon3 from "../assets/partner/icon3.png";
+import icon4 from "../assets/partner/icon6.png";
+
+import img1 from "../assets/partner/img1.png";
+import img2 from "../assets/partner/img2.png";
+import img3 from "../assets/partner/img3.png";
+import img4 from "../assets/partner/img6.png";
+
+import navost from "../assets/img/new.jpg";
+import result from "../assets/img/filter.jpg";
+
+import photo1 from "../assets/catalog/img1.png";
+import photo2 from "../assets/catalog/img2.png";
+import photo3 from "../assets/catalog/img3.png";
+import photo4 from "../assets/catalog/img4.png";
+import photo5 from "../assets/catalog/img5.png";
+import photo6 from "../assets/catalog/img6.png";
+
+import servicePhoto1 from "../assets/img/prinsp1.png";
+import servicePhoto2 from "../assets/img/prinsp2.png";
+import servicePhoto3 from "../assets/img/prinsp3.png";
+
+import item1 from "../assets/img/img1.png";
+import item2 from "../assets/img/img2.png";
+import item3 from "../assets/img/img3.png";
+
+import news3 from "../assets/news/news3.webp"
+import isl from "../assets/news/isl.webp"
+import iraq from "../assets/news/iraq.webp"
+
+import ione from "../assets/news/isl/one.webp"
+import itwo from "../assets/news/isl/two.webp"
+import ithree from "../assets/news/isl/four.webp"
+
+import iraq1 from "../assets/news/iraq/one.webp"
+
+import world1 from "../assets/news/istanbul.webp"
+import world3 from "../assets/news/shanghai.webp"
+import world2 from "../assets/news/tashkent.webp"
+import world4 from "../assets/news/moscow.webp"
+import world5 from "../assets/news/astana.webp"
+import world6 from "../assets/news/dubai.webp"
+
+import one from "../assets/news/shanhai/one.webp"
+import two from "../assets/news/shanhai/two.webp"
+import three from "../assets/news/shanhai/three.webp"
+import four from "../assets/news/shanhai/four.webp"
+
+import Tone from "../assets/news/tashkent/one.webp"
+import Ttwo from "../assets/news/tashkent/two.webp"
+import Tthree from "../assets/news/tashkent/three.webp"
+import Tfour from "../assets/news/tashkent/four.webp"
+
+import Ione from "../assets/news/istanbul/one.webp"
+import Itwo from "../assets/news/istanbul/two.webp"
+import Ithree from "../assets/news/istanbul/three.webp"
+import Ifour from "../assets/news/istanbul/four.webp"
+
+import Mone from "../assets/news/moscow/one.webp"
+import Mtwo from "../assets/news/moscow/two.webp"
+import Mthree from "../assets/news/moscow/three.webp"
+import Mfour from "../assets/news/moscow/four.webp"
+
+import Aone from "../assets/news/astana/one.webp"
+import Atwo from "../assets/news/astana/two.webp"
+import Athree from "../assets/news/astana/three.webp"
+import Afour from "../assets/news/astana/four.webp"
+
+import Done from "../assets/news/dubai/one.webp"
+import Dtwo from "../assets/news/dubai/two.webp"
+import Dthree from "../assets/news/dubai/three.webp"
+import Dfour from "../assets/news/dubai/four.webp"
+
+export const PARTNER = [
+  {
+    id: 1,
+    flag: flag1,
+    img: img1,
+    icon: icon1,
+    name: "Южная Корея",
+  },
+  {
+    id: 2,
+    flag: flag2,
+    img: img2,
+    icon: icon2,
+    name: "США",
+  },
+  {
+    id: 3,
+    flag: flag1,
+    img: img3,
+    icon: icon3,
+    name: "Южная Корея",
+  },
+  {
+    id: 6,
+    flag: flag3,
+    img: img4,
+    icon: icon4,
+    name: "Китай",
+  }
+];
+
+export const NEWS = [
+  {
+    id: 1,
+    img: navost,
+    title: "Технология",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 2,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 3,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 4,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 5,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 6,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 7,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  },
+  {
+    id: 8,
+    img: navost,
+    title: "Тестовая новость бренда TRT",
+    desc: "Нашими партнерами являются компании зарекомендовавшие себя на мировой арене как производители высококачественного сырья с многолетним опытом.",
+    date: "24.07.2023",
+  }
+];
+
+export const FILTER = [
+  {
+    id: 1,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 2,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 3,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 4,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 5,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 6,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 7,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 8,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 9,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 10,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 11,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  },
+  {
+    id: 12,
+    img: result,
+    title: "Рулевой наконечник TRT 7172",
+    desc: "Рулевые наконечники",
+  }
+];
+
+export const Catalog = [
+  {
+    id: 1,
+    name: "Рычаги подвески",
+    imageUrl: photo1,
+  },
+  {
+    id: 2,
+    name: "Шаровые опоры",
+    imageUrl: photo2,
+  },
+  {
+    id: 3,
+    name: "Наконечники рулевой тяги",
+    imageUrl: photo3,
+  },
+  {
+    id: 4,
+    name: "Резиновые комплектующие",
+    imageUrl: photo4,
+  },
+  {
+    id: 5,
+    name: "Стойки стабилизатора",
+    imageUrl: photo5,
+  },
+  {
+    id: 6,
+    name: "Шарниры и рулевые тяги",
+    imageUrl: photo6,
+  }
+];
+
+export const ACCARDION = [
+  {
+    id: 1,
+    country: "Украина",
+    name: "ТОВ «ПЕТОЛАВТО»",
+    title: "Пироговский путь, 34; Киев, 03083, Украина",
+    number: "+380(50)3146633",
+  },
+  {
+    id: 2,
+    country: "Таджикистан",
+    name: "ООО «ТОСОЛ-ПЛЮС»",
+    title:
+      "Таджикистан, Согдийская область, Дж. Расуловский район, пгт Мехробод ул. И. Нурматов 45/4",
+    number: "+992 92 707 49 86",
+  },
+  {
+    id: 3,
+    country: "Казахстан",
+    name: "TOO “Tanauto Kazakhstan”",
+    title: "Республика Казахстан, 050050, г. Алматы, пр. Райымбека д.169 А",
+    number: "+7 727 347 00 26",
+  },
+  {
+    id: 4,
+    country: "Туркменистан",
+    name: "ИП «Нурыев Гуванч Тагандурдыевич»",
+    title: "Туркменистан, Марыйский велаят, Векилбазар Этрап, Акгонур",
+    number: "+993 65 551008",
+  },
+];
+
+export const ACCARDIONEN = [
+  {
+    id: 1,
+    country: "Ukraine",
+    name: "LLC “PETOLAVTO”",
+    title: "Pirohovskyi put, 34; Kyiv, 03083, Ukraine",
+    number: "+380(50)3146633",
+  },
+  {
+    id: 2,
+    country: "Tajikistan",
+    name: "LLC “TOSOL-PLUS”",
+    title:
+      "Tajikistan, Sughd region, J. Rasulov district, Mekhrobod settlement, I. Nurmatov street 45/4",
+    number: "+992 92 707 49 86",
+  },
+  {
+    id: 3,
+    country: "Kazakhstan",
+    name: "TOO “Tanauto Kazakhstan”",
+    title: "Republic of Kazakhstan, 050050, Almaty, 169 A Raiymbek Ave.",
+    number: "+7 727 347 00 26",
+  },
+  {
+    id: 4,
+    country: "Turkmenistan",
+    name: "IP “Nuryev Guvanch Tagandurdyevich”",
+    title: "Turkmenistan, Mary velayat, Vekilbazar Etrap, Akgonur",
+    number: "+993 65 551008",
+  },
+];
+
+export const SERVICERU = [
+  {
+    id: 1,
+    img: servicePhoto1,
+    number: "01",
+    name: "Надежность и качество",
+    desc: "Наше оборудование и процессы производства направлены на обеспечение долговечности и надежности наших продуктов",
+  },
+  {
+    id: 2,
+    img: servicePhoto2,
+    number: "02",
+    name: "Передовые технологии",
+    desc: "Cовременные методы тестирования, автоматизированные системы контроля качества и инновационные материалы в производстве",
+  },
+  {
+    id: 3,
+    img: servicePhoto3,
+    number: "03",
+    name: "Клиентоориентированность и гибкость",
+    desc: "Мы ценим наших клиентов и стремимся удовлетворить их индивидуальные потребности. Благодаря высокому уровню гибкости в производстве мы способны адаптироваться к изменениям на рынке и быстро реагировать на запросы клиентов. Мы поддерживаем долгосрочные партнерские отношения.",
+  },
+];
+
+export const SERVICEENG = [
+  {
+    id: 1,
+    name: "Reliability and Quality",
+    desc: "Our equipment and production processes are aimed at ensuring the durability and reliability of our products",
+    img: servicePhoto1,
+    number: "01",
+  },
+  {
+    id: 2,
+    name: "Advanced Technologies",
+    desc: "Modern testing methods, automated quality control systems and innovative materials in production",
+    img: servicePhoto2,
+    number: "02",
+  },
+  {
+    id: 3,
+    name: "Customer Orientation and Flexibility",
+    desc: "We value our clients and strive to meet their individual needs. Thanks to our flexibility in production, we can adapt to market changes and respond quickly to customer demands. We maintain long-term partnerships.",
+    img: servicePhoto3,
+    number: "03",
+  },
+];
+
+export const Swipper = [
+  {
+    id: 1,
+    img: item1,
+    title: "Опора шаровая TRT SPARK R8004",
+    subtitle: "Шаровые опоры",
+  },
+  {
+    id: 2,
+    img: item2,
+    title: "Рулевой наконечник TRT 7172",
+    subtitle: "Рулевые наконечники",
+  },
+  {
+    id: 3,
+    img: item3,
+    title: "Рычаг подвески TRT SPARK 1424",
+    subtitle: "Рычаги подвески",
+  },
+  {
+    id: 4,
+    img: item3,
+    title: "Рулевой наконечник TRT 7172",
+    subtitle: "Рулевые наконечники",
+  },
+  {
+    id: 1,
+    img: item1,
+    title: "Опора TRT SPARK R8004",
+    subtitle: "Шаровые опоры",
+  },
+  {
+    id: 2,
+    img: item2,
+    title: "Рулевой TRT 7172",
+    subtitle: "Рулевые наконечники",
+  },
+  {
+    id: 3,
+    img: item3,
+    title: "Рычаг TRT SPARK 1424",
+    subtitle: "Рычаги подвески",
+  },
+  {
+    id: 4,
+    img: item3,
+    title: "Рулевой наконечник 7172",
+    subtitle: "Рулевые наконечники",
+  },
+];
+
+export const newsData = [
+  {
+    id: 1,
+    category: "Новости",
+    world: [""],
+    title: "Узбекско-Пакистанский бизнес-форум и выставка ТРТ в Исламабаде",
+    description: ["Узбекистано–Пакистанский бизнес-форум и выставка TRT пройдут 5–6 февраля 2026 года в Исламабаде, столице Исламской Республики Пакистан."],
+    date: "5–6 февраль 2026",
+    img: isl,
+    image: [ione, itwo, ithree],
+    fullContent: ["Эти мероприятия послужат важной площадкой для прямого диалога и сотрудничества между представителями государственных институтов и бизнес-сообщества обеих стран.", "Форум будет посвящен укреплению двусторонних торгово-экономических отношений, инвестиционному сотрудничеству и обмену опытом между узбекскими и пакистанскими компаниями. Ключевыми темами обсуждения станут инвестиционный потенциал Узбекистана, доступные механизмы поддержки иностранных инвесторов, а также стратегии создания и дальнейшего развития благоприятного инвестиционного климата.", "Узбекско-пакистанский бизнес-форум и выставка ТРТ подчеркивают растущий интерес обеих стран к расширению экономического сотрудничества и созданию новых возможностей для взаимного роста."]
+  },
+  {
+    id: 2,
+    category: "Новости",
+    world: [""],
+    title: "TRT на Международной ярмарке в Багдаде 2026",
+    description: ["ООО \"TRT JV TECHNOLOGIES REAL TIME\" принимает участие в Международной ярмарке \"Baghdad International Fair 2026\", которая в настоящее время проходит в Багдаде, столице Республики Ирак. Выставка является одной из ключевых международных торговых площадок региона, объединяющей производителей, дистрибьюторов и специалистов отрасли из различных секторов."],
+    date: "1-7 февраль, 2026",
+    img: iraq,
+    image: [iraq,iraq1],
+    fullContent: ["В рамках выставки TRT демонстрирует свои высококачественные автомобильные компоненты иракским импортерам, дистрибьюторам и представителям местного рынка. Мероприятие предоставляет важную возможность представить продукцию узбекского производства на новых рынках и укрепить международное присутствие ТРТ.", "В ходе выставки представители ТРТ провели ряд продуктивных переговоров с потенциальными партнерами. Обсуждения были сосредоточены на:", "• Анализ рынка автомобилей Ирака", "• Высоко востребованные сегменты автомобильных компонентов", "• Возможности логистики и дистрибуции", "• Стратегии расширения присутствия продуктов ТРТ в Ираке", "В результате этих встреч был успешно заключен ряд экспортных соглашений, что ознаменовало важный шаг к долгосрочному сотрудничеству с иракскими партнерами.", "Участие в Багдадской международной ярмарке 2026 подчеркивает приверженность ТРТ расширению экспортных рынков, укреплению узбекско-иракских торгово-экономических отношений и поставке надежных, высокопроизводительных автомобильных решений клиентам по всему миру."]
+  },
+  {
+    id: 4,
+    category: "Новости",
+    world: ["Автомеханика Дубай", "Автомеханика Астана", "MIMS Automobility Moscow", "Automechanika Istanbul", "Automechanika Tashkent", "Automechanika Shanghai"],
+    title: "TRT на ведущих международных автомобильных выставках 2025",
+    description: ["ООО \"TRT JV TECHNOLOGIES OF REAL TIME\" с гордостью участвует в самых престижных в мире выставках после автомобильного рынка, укрепляя свое присутствие в мире и расширяя международные партнерские отношения.", "В 2025 году TRT продемонстрировала свои высококачественные автомобильные компоненты на следующих крупных отраслевых мероприятиях:"],
+    date: "2025",
+    img: news3,
+    image: [world6, world5, world4, world1, world2, world3],
+    locationData: [
+      {
+        id: 'dubai',
+        title: 'Автомеханика Дубай',
+        location: 'Дубай, ОАЭ',
+        description: 'Проводимая в Объединенных Арабских Эмиратах, Automechanika Dubai служит крупнейшей международной торговой выставкой для послерыночной автомобильной промышленности на Ближнем Востоке. На этой стратегической платформе TRT представила свои экспортно-ориентированные автомобильные компоненты дистрибьюторам, оптовым торговцам и региональным партнерам из ГСК, Африки и Азии. Выставка позволила TRT укрепить свое присутствие на рынках Ближнего Востока и инициировать новые дистрибьюторские соглашения.',
+        images: [Done, Dtwo, Dthree, Dfour],
+        position: 'right'
+      },
+      {
+        id: 'astana',
+        title: 'Автомеханика Астана',
+        location: 'Астана, Казахстан',
+        description: '"Автомеханика Астана" играет ключевую роль в соединении автомобильных рынков Центральной Азии. TRT использовала эту платформу для расширения сотрудничества в Казахстане и соседних странах, представляя инновационные решения, адаптированные к региональному рыночному спросу. Деловые переговоры были сосредоточены на оптимизации логистики, развитии цепочек поставок и долгосрочном партнерстве в области дистрибуции.',
+        images: [Aone, Atwo, Athree, Afour],
+        position: 'left'
+      },
+      {
+        id: 'moscow',
+        title: 'MIMS Automobile Москва',
+        location: 'Москва, Россия',
+        description: 'MIMS Automobility Москва - одна из крупнейших выставок автомобильной промышленности в Восточной Европе. В ходе выставки представители ТРТ провели продуктивные встречи с российскими дистрибьюторами и операторами сервисных сетей. В центре обсуждения были сегменты автомобильных компонентов, пользующиеся высоким спросом, а также стратегии укрепления присутствия на рынке в России и странах СНГ.',
+        images: [Mone, Mtwo, Mthree, Mfour],
+        position: 'right'
+      },
+      {
+        id: 'istanbul',
+        title: 'Автомеханика Стамбул',
+        location: 'Стамбул, Турция',
+        description: 'Automechanika Istanbul 2025 предоставила TRT прямой доступ к европейским, балканским и ближневосточным рынкам. Компания представила новейшие линии продукции, подчеркнув точность изготовления, долговечность и соответствие международным стандартам качества. Мероприятие способствовало расширению дистрибьюторской сети TRT в Турции и соседних регионах.',
+        images: [Ione, Itwo, Ithree, Ifour],
+        position: 'left'
+      },
+      {
+        id: 'tashkent',
+        title: 'Автомеханика Ташкент',
+        location: 'Ташкент, Узбекистан',
+        description: 'Automechanika Tashkent 2025 отметила лидерство TRT в отечественном автомобилестроении. Выставка послужила важной площадкой для демонстрации прочности узбекских автомобильных компонентов и укрепления сотрудничества с иностранными посетителями, посещающими мероприятие.',
+        images: [Tone, Ttwo, Tfour, Tthree],
+        position: 'right'
+      },
+      {
+        id: 'shanghai',
+        title: 'Автомеханика Шанхай',
+        location: 'Шанхай, Китай',
+        description: 'Automechanika Shanghai 2025, одна из крупнейших автомобильных выставок в мире, позволила TRT взаимодействовать с азиатскими производителями, поставщиками и глобальными дистрибьюторами. Участие в этой выставке подтвердило приверженность TRT технологическому прогрессу и интеграции в глобальную цепочку поставок автомобилей.',
+        images: [one, four, two, three],
+        position: 'left'
+      }
+    ]
+  }
+]
+
+export const newsDataEn = [
+  {
+    id: 1,
+    category: "News",
+    world: [""],
+    title: "Uzbekistan–Pakistan Business Forum & TRT Exhibition in Islamabad",
+    description: ["The Uzbekistan–Pakistan Business Forum and the TRT Exhibition will be held on 5–6 February 2026 in Islamabad, the capital of the Islamic Republic of Pakistan."],
+    date: "5–6 February 2026",
+    img: isl,
+    image: [ione, itwo, ithree],
+    fullContent: ["These events will serve as an important platform for direct dialogue and cooperation between representatives of government institutions and the business communities of both countries.", "The forum will focus on strengthening bilateral trade and economic relations, promoting investment cooperation, and facilitating the exchange of experience between Uzbek and Pakistani companies. Key discussion topics will include Uzbekistan’s investment potential, available support mechanisms for foreign investors, and strategies for creating and further developing a favorable investment climate.", "As part of the program, the TRT Exhibition will showcase a wide range of automotive components manufactured by TRT JV LLC “TECHNOLOGIES OF REAL TIME.” The exhibition is aimed at promoting export-oriented products, expanding business partnerships, and encouraging the development of long-term cooperative ties with Pakistani companies.", "The Uzbekistan–Pakistan Business Forum and the TRT Exhibition highlight the growing interest of both countries in expanding economic collaboration and creating new opportunities for mutual growth."]
+  },
+  {
+    id: 2,
+    category: "News",
+    world: [""],
+    title: "TRT at Baghdad International Fair 2026",
+    description: ["TRT JV LLC “TECHNOLOGIES OF REAL TIME” is participating in the Baghdad International Fair 2026, which is currently being held in Baghdad, the capital of the Republic of Iraq. The exhibition serves as one of the region’s key international trade platforms, bringing together manufacturers, distributors, and industry professionals from across multiple sectors."],
+    date: "1-7 February, 2026",
+    img: iraq,
+    image: [iraq, iraq1],
+    fullContent: ["Within the framework of the exhibition, TRT is showcasing its high-quality automotive components to Iraqi importers, distributors, and local market representatives. The event provides an important opportunity to present Uzbek-made products to new markets and to strengthen TRT’s international presence.", "During the exhibition, TRT representatives held a series of productive negotiations with potential partners. Discussions focused on:", "• Analysis of the Iraqi automotive market", "• High-demand automotive component segments", "• Logistics and distribution opportunities", "• Strategies for expanding the presence of TRT products in Iraq", "As a result of these meetings, a number of export agreements were successfully concluded, marking an important step toward long-term cooperation with Iraqi partners.", "Participation in the Baghdad International Fair 2026 highlights TRT’s commitment to expanding export markets, strengthening Uzbekistan–Iraq trade and economic relations, and delivering reliable, high-performance automotive solutions to customers worldwide."]
+  },
+  {
+    id: 4,
+    category: "News",
+    world: ["Automechanika Dubai", "Automechanika Astana", "MIMS Automobility Moscow", "Automechanika Istanbul", "Automechanika Tashkent", "Automechanika Shanghai"],
+    title: "TRT at Leading International Automotive Exhibitions 2025",
+    description: ["TRT JV LLC “TECHNOLOGIES OF REAL TIME” proudly participates in the world’s most influential automotive aftermarket exhibitions, strengthening its global presence and expanding international partnerships.", "In 2025, TRT showcased its high-quality automotive components at the following major industry events:"],
+    date: "2025",
+    img: news3,
+    image: [world6, world5, world4, world1, world2, world3],
+    locationData: [
+      {
+        id: 'dubai',
+        title: 'Automechanika Dubai',
+        location: 'Dubai, UAE',
+        description: 'Held in the United Arab Emirates, Automechanika Dubai serves as the largest international trade exhibition for the automotive aftermarket industry in the Middle East. At this strategic platform, TRT presented its export-oriented automotive components to distributors, wholesalers, and regional partners from the GCC, Africa, and Asia. The exhibition enabled TRT to strengthen its presence in Middle Eastern markets and initiate new distribution agreements.',
+        images: [Done, Dtwo, Dthree, Dfour],
+        position: 'right'
+      },
+      {
+        id: 'astana',
+        title: 'Automechanika Astana',
+        location: 'Astana, Kazakhstan',
+        description: 'Automechanika Astana plays a key role in connecting Central Asian automotive markets. TRT used this platform to expand cooperation within Kazakhstan and neighboring countries, presenting innovative solutions tailored to regional market demand. Business negotiations focused on logistics optimization, supply chain development, and long-term distribution partnerships.',
+        images: [Aone, Atwo, Athree, Afour],
+        position: 'left'
+      },
+      {
+        id: 'moscow',
+        title: 'MIMS Automobility Moscow',
+        location: 'Moscow, Russia',
+        description: 'MIMS Automobility Moscow is one of the largest automotive industry exhibitions in Eastern Europe. During the exhibition, TRT representatives held productive meetings with Russian distributors and service network operators. Discussions centered on high-demand automotive component segments and strategies for strengthening market presence in Russia and CIS countries.',
+        images: [Mone, Mtwo, Mthree, Mfour],
+        position: 'right'
+      },
+      {
+        id: 'istanbul',
+        title: 'Automechanika Istanbul',
+        location: 'Istanbul, Türkiye',
+        description: 'Automechanika Istanbul 2025 provided TRT with direct access to European, Balkan, and Middle Eastern markets. The company showcased its latest product lines, emphasizing manufacturing precision, durability, and compliance with international quality standards. The event contributed to expanding TRT’s distribution network across Turkey and neighboring regions.',
+        images: [Ione, Itwo, Ithree, Ifour],
+        position: 'left'
+      },
+      {
+        id: 'tashkent',
+        title: 'Automechanika Tashkent',
+        location: 'Tashkent, Uzbekistan',
+        description: 'Automechanika Tashkent 2025 highlighted TRT’s leadership within the domestic automotive manufacturing sector. The exhibition served as an important platform to demonstrate the strength of Uzbek-made automotive components and to strengthen cooperation with international visitors attending the event.',
+        images: [Tone, Ttwo, Tfour, Tthree],
+        position: 'right'
+      },
+      {
+        id: 'shanghai',
+        title: 'Automechanika Shanghai',
+        location: 'Shanghai, China',
+        description: 'Automechanika Shanghai 2025, one of the largest automotive exhibitions globally, allowed TRT to engage with Asian manufacturers, suppliers, and global distributors. Participation in this exhibition reinforced TRT’s commitment to technological advancement and integration into the global automotive supply chain.',
+        images: [one, four, two, three],
+        position: 'left'
+      }
+    ]
+  }
+]

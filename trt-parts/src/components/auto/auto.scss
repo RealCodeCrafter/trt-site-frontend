@@ -1,0 +1,21 @@
+.auto {
+  width: 100%;
+  height: 300px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 400px) {
+    height: auto;
+    background: url("../../assets/img/bgimg.jpg") no-repeat center
+      center/cover;
+    height: 210px;
+
+    img {
+      display: none;
+    }
+  }
+}
